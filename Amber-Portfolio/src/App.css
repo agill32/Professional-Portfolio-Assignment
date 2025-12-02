@@ -1,0 +1,20 @@
+#root {
+  background: #000000;
+}
+.side {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  width: 400px;
+  background: #140513;
+}
+
+.main {
+  background: #3c203a;
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  width: 1200px;
+  margin-left: 400px;
+  overflow: scroll;
+}
