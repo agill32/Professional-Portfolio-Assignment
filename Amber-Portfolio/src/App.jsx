@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
+import profilePic from '/vite.svg'
 import './App.css'
 
 function App() {
@@ -42,6 +42,7 @@ function App() {
 
     <div class = "education">
       Education:
+      <h1 class = "header"> Louisiana State University <br/> August 2022 - May 2026 </h1>
     </div>
   
       <div class = "projects">
