@@ -6,15 +6,78 @@
   top: 0;
   bottom: 0;
   width: 400px;
-  background: #140513;
+  background: #231022;
+  text-align: center;
+  font-size: 45px;
+  background: #231022;
+
 }
 
-.main {
-  background: #3c203a;
+.decor {
   position: fixed;
   top: 0;
   bottom: 0;
-  width: 1200px;
+  width: 50px;
+  margin-left: 0px;
+  background: #4990af;
+}
+
+.about {
+  font-size: 50px;
+  margin-left: 80px;
+  color:#4990af;
+}
+
+.education {
+  font-size: 50px;
+  margin-left: 80px;
+  color:#4990af;
+}
+
+.projects {
+  font-size: 50px;
+  margin-left: 80px;
+  color:#4990af;
+}
+
+.languages {
+  font-size: 50px;
+  margin-left: 80px;
+  text-align: left;
+  color:#4990af;
+}
+
+.sub {
+  font-size: 30px;
+  margin-top:0px;
+}
+
+.info {
+  font-size: 20px;
+  padding: 10px;
+  
+}
+
+.links {
+  color: #00013d;
+  text-align: right;
+  font-size: 40px;
+}
+
+.header {
+  color: #93e6ed;
+  text-align: right;
+  font-size: 20px;
+  padding:5px;
+}
+
+.main {
+  background: #3b273a;
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  width: 73%;
   margin-left: 400px;
-  overflow: scroll;
+  padding-right:50px;
+  overflow-y: scroll;
 }
