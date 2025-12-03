@@ -1,4 +1,3 @@
-import { useState } from 'react'
 import profilePic from './assets/profile_pic.JPG'
 import './App.css'
 
