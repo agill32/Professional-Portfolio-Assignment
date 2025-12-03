@@ -1,0 +1,109 @@
+#root {
+  background: #000000;
+}
+.side {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  width: 400px;
+  background: #231022;
+  text-align: center;
+  font-size: 50px;
+  color: #9a90e8;
+
+}
+
+.decor {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  width: 50px;
+  margin-left: 0px;
+  background: #4990af;
+}
+
+.prof {
+  width: 200px;
+  height: auto;
+  margin-bottom: 15px;
+}
+
+.p5 {
+  width: 150px;
+  height: auto;
+  margin-bottom: 15px;
+}
+
+.runner {
+  width: 100px;
+  height: auto;
+  margin-bottom: 15px;
+}
+
+.echoes {
+  width: 150px;
+  height: auto;
+  margin-bottom: 15px;
+}
+
+.GitTogether {
+  width: 200px;
+  height: auto;
+  margin-bottom: 15px;
+}
+
+.about {
+  font-size: 50px;
+  margin-left: 80px;
+  color:#5ebae1;
+  margin-left:100px;
+}
+
+.education {
+  font-size: 50px;
+  margin-left: 80px;
+  color:#5ebae1;
+  margin-left:100px;
+}
+
+.projects {
+  font-size: 50px;
+  margin-left: 80px;
+  color:#5ebae1;
+  margin-left:100px;
+}
+
+.sub {
+  font-size: 30px;
+  margin-top:0px;
+}
+
+.info {
+  font-size: 19px;
+  padding: 5px;
+  margin-top: 10px;
+}
+
+.links {
+  color: #00013d;
+  text-align: center;
+  font-size: 40px;
+}
+
+.header {
+  color: #93e6ed;
+  text-align: center;
+  font-size: 20px;
+  padding:5px;
+}
+
+.main {
+  background: #3b273a;
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  width: 73%;
+  margin-left: 400px;
+  padding-right:50px;
+  overflow-y: scroll;
+}
