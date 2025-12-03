@@ -1,6 +1,5 @@
 import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import profilePic from '/vite.svg'
+import profilePic from './assets/profile_pic.JPG'
 import './App.css'
 
 function App() {
@@ -12,17 +11,19 @@ function App() {
       <h1 class = "sub"> Professional Portfolio </h1>
       <h1 class = "info"> 
       <div>
-          temp
+          <img class = "prof" src = {profilePic} alt = "Profile Picture"></img>
       </div>
-      <a href="https://github.com/agill32" target="_blank"> Personal GitHub: agill32 </a>
+      Personal GitHub: <br/> agill32 
       <br/>
-      LSU email: agill32@lsu.edu
       <br/>
-      Personal email: ambergill2004@gmail.com
+      LSU email: <br/> agill32@lsu.edu
       <br/>
-      Work email: amberg32workmail@gmail.com
+      <br/>
+      Personal email: <br/> ambergill2004@gmail.com
+      <br/>
+      <br/>
+      Work email: <br/> amberg32workmail@gmail.com
       </h1>
-
       <a href = "#about"> About </a>
       <br/>
       <a href = "#education"> Education </a>

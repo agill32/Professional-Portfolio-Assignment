@@ -8,7 +8,7 @@
   width: 400px;
   background: #231022;
   text-align: center;
-  font-size: 45px;
+  font-size: 40px;
   background: #231022;
 
 }
@@ -20,6 +20,12 @@
   width: 50px;
   margin-left: 0px;
   background: #4990af;
+}
+
+.prof {
+  width: 200px;
+  height: auto;
+  margin-bottom: 15px;
 }
 
 .about {
@@ -53,9 +59,9 @@
 }
 
 .info {
-  font-size: 20px;
-  padding: 10px;
-  
+  font-size: 19px;
+  padding: 5px;
+  margin-top: 10px;
 }
 
 .links {
